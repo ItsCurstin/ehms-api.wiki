@@ -71,7 +71,7 @@ There are many MySQL Clients and SQL/database clients that are able to access an
 
 The is guide will use the terminal or command line interface (cli) to interact with MySQL Server. It's recommend to use a GUI Client if you planning to use MySQL extensively. However, this guide will just how to setup basic users, change passwords etc. Mainly just the configuration of MySQL Server.
 
-# Set MySQL environment
+## Set MySQL environment variable
 
 
 
