@@ -1,13 +1,15 @@
 # MySQL Installation and Configuration
 
-Download
+_**NOTE: This guide will be done on Windows 10/11. There will be a linux/unix configuration guide for mac/linux users.**_
+
+Download MySQL
 Windows 10: https://dev.mysql.com/downloads/file/?id=512698
 Mac: https://dev.mysql.com/downloads/mysql/
 
 If unsure which file to download, refer to this video. The video will explain how to install and setup MySQL on your MacBook.
 For Mac, https://www.youtube.com/watch?v=2cvH0HRjZF8
 
-# Installation
+# Installation of MySQL
 
 ****_**NOTE: Please replace my name with your name in any of the screenshots. Also, some of the screens are not listed here that's because it is only a screen where you have to click next or execute. **_****
 
@@ -62,6 +64,16 @@ After downloading, run the installer.
 
 17.
 ![17](https://user-images.githubusercontent.com/67284885/184165637-fa14ea74-d52f-4570-90af-f4ac2f0d9c68.png)
+
+# Configure MySQL environment
+
+There are many MySQL Clients and SQL/database clients that are able to access and manage MYSQL Server. There are GUIs' like [MySQL Workbench](https://dev.mysql.com/downloads/workbench/) (which will be installed if you download and installed the complete package for windows and mac.) To mention a few others, [PhpMyAdmin](https://www.phpmyadmin.net/downloads/), dbForge Studio (paid software) and [DBeaver](https://dbeaver.io/download/).
+
+The is guide will use the terminal or command line interface (cli) to interact with MySQL Server. It's recommend to use a GUI Client if you planning to use MySQL extensively. However, this guide will just how to setup basic users, change passwords etc. Mainly just the configuration of MySQL Server.
+
+# Set MySQL environment
+
+
 
 
  
